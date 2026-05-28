@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Con Đường Hữu Cơ — Hồ Sơ Năng Lực & Tầm Nhìn 2026–2030</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --forest: #0d2b1d;
+    --forest-mid: #1a4a2e;
+    --forest-light: #2d6b42;
+    --gold: #c9a858;
+    --gold-light: #e2c882;
+    --cream: #f7f3ec;
+    --cream-dark: #ede7db;
+    --cream-deeper: #ddd4c4;
+    --charcoal: #1a1a18;
+    --muted: #5a5a52;
+    --border: rgba(201, 168, 88, 0.25);
+  }
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    background: var(--cream);
+    color: var(--charcoal);
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-weight: 400;
+    line-height: 1.75;
+    overflow-x: hidden;
+  }
+
+  /* TYPOGRAPHY */
+  h1, h2, h3, h4 { font-family: 'Cormorant Garamond', serif; font-weight: 500; line-height: 1.2; }
+  .serif { font-family: 'Cormorant Garamond', serif; }
+
+  /* REVEAL ANIMATIONS */
+  .reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.8s ease, transform 0.8s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-left { opacity: 0; transform: translateX(-32px); transition: opacity 0.8s ease, transform 0.8s ease; }
+  .reveal-left.visible { opacity: 1; transform: translateX(0); }
+  .reveal-right { opacity: 0; transform: translateX(32px); transition: opacity 0.8s ease, transform 0.8s ease; }
+  .reveal-right.visible { opacity: 1; transform: translateX(0); }
+  .reveal-scale { opacity: 0; transform: scale(0.95); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal-scale.visible { opacity: 1; transform: scale(1); }
+  .delay-1 { transition-delay: 0.1s; }
+  .delay-2 { transition-delay: 0.2s; }
+  .delay-3 { transition-delay: 0.35s; }
+  .delay-4 { transition-delay: 0.5s; }
+  .delay-5 { transition-delay: 0.65s; }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.25rem 4rem;
+    background: rgba(13, 43, 29, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201, 168, 88, 0.15);
+    transition: all 0.4s ease;
+  }
+  nav.scrolled { padding: 0.9rem 4rem; }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem; font-weight: 500; letter-spacing: 0.08em;
+    color: var(--gold-light); text-decoration: none;
+  }
+  .nav-logo span { color: rgba(255,255,255,0.5); font-size: 0.8rem; }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,0.65); text-decoration: none;
+    font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase;
+    transition: color 0.3s;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+
+  /* HERO */
+  #hero {
+    min-height: 100vh;
+    background: var(--forest);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+    padding: 8rem 2rem 6rem;
+  }
+  .hero-texture {
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(45, 107, 66, 0.35) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 40% at 80% 100%, rgba(26, 74, 46, 0.4) 0%, transparent 50%);
+  }
+  .hero-grid {
+    position: absolute; inset: 0; opacity: 0.04;
+    background-image: linear-gradient(rgba(201,168,88,1) 1px, transparent 1px), linear-gradient(90deg, rgba(201,168,88,1) 1px, transparent 1px);
+    background-size: 80px 80px;
+  }
+  .hero-content { position: relative; z-index: 2; text-align: center; max-width: 860px; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    border: 1px solid rgba(201, 168, 88, 0.4);
+    padding: 0.4rem 1.2rem; border-radius: 2rem;
+    font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 2.5rem;
+    animation: fadeInDown 1s ease 0.2s both;
+  }
+  .hero-badge::before { content: ''; display: block; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+  .hero-eyebrow {
+    font-family: 'Cormorant Garamond', serif; font-size: 1rem; font-weight: 300;
+    color: rgba(255,255,255,0.5); letter-spacing: 0.3em; text-transform: uppercase;
+    margin-bottom: 1.5rem; animation: fadeInDown 1s ease 0.35s both;
+  }
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif; font-size: clamp(3.5rem, 8vw, 6.5rem);
+    font-weight: 300; color: #fff; line-height: 1.05; margin-bottom: 1rem;
+    animation: fadeInUp 1s ease 0.5s both;
+  }
+  .hero-title em { font-style: italic; color: var(--gold-light); }
+  .hero-subtitle {
+    font-family: 'Cormorant Garamond', serif; font-size: clamp(1rem, 2vw, 1.3rem);
+    color: rgba(255,255,255,0.5); letter-spacing: 0.08em; margin-bottom: 3rem;
+    animation: fadeInUp 1s ease 0.65s both;
+  }
+  .hero-quote {
+    font-family: 'Cormorant Garamond', serif; font-size: clamp(1.1rem, 2vw, 1.45rem);
+    font-style: italic; color: rgba(255,255,255,0.82); line-height: 1.7;
+    max-width: 720px; margin: 0 auto 3.5rem;
+    padding: 1.5rem 2rem; border-left: 2px solid var(--gold);
+    text-align: left;
+    animation: fadeInUp 1s ease 0.8s both;
+  }
+  .hero-divider {
+    display: flex; align-items: center; gap: 1rem;
+    margin-bottom: 3rem; opacity: 0.4;
+    animation: fadeIn 1s ease 1s both;
+  }
+  .hero-divider::before, .hero-divider::after {
+    content: ''; flex: 1; height: 1px; background: linear-gradient(to right, transparent, var(--gold));
+  }
+  .hero-divider::after { background: linear-gradient(to left, transparent, var(--gold)); }
+  .hero-divider span { font-size: 0.7rem; letter-spacing: 0.2em; color: var(--gold); text-transform: uppercase; white-space: nowrap; }
+  .hero-stats {
+    display: flex; gap: 3rem; justify-content: center; flex-wrap: wrap;
+    animation: fadeInUp 1s ease 1.1s both;
+  }
+  .hero-stat { text-align: center; }
+  .hero-stat-num {
+    font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; font-weight: 500;
+    color: var(--gold-light); display: block; line-height: 1;
+  }
+  .hero-stat-label { font-size: 0.72rem; color: rgba(255,255,255,0.45); letter-spacing: 0.1em; text-transform: uppercase; }
+  .scroll-indicator {
+    position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+    color: rgba(255,255,255,0.3); font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase;
+    animation: fadeIn 2s ease 1.5s both;
+  }
+  .scroll-arrow {
+    width: 1px; height: 40px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+
+  /* SECTION SHARED */
+  section { padding: 7rem 2rem; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .section-label {
+    font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--forest-light); font-weight: 500; margin-bottom: 0.75rem;
+    display: flex; align-items: center; gap: 0.75rem;
+  }
+  .section-label::after { content: ''; flex: none; width: 32px; height: 1px; background: var(--forest-light); }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif; font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 400; color: var(--forest); line-height: 1.15; margin-bottom: 1rem;
+  }
+  .section-title em { font-style: italic; color: var(--forest-light); }
+  .section-lead {
+    font-size: 1.05rem; color: var(--muted); max-width: 640px; line-height: 1.8;
+    margin-bottom: 4rem;
+  }
+  .gold-rule { display: block; width: 60px; height: 2px; background: var(--gold); margin-bottom: 2rem; }
+
+  /* INTRO SECTION */
+  #intro { background: var(--cream); }
+  .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+  .intro-body { font-size: 1rem; color: #3a3a32; line-height: 1.9; }
+  .intro-body p { margin-bottom: 1.25rem; }
+  .intro-highlight {
+    background: var(--forest); color: #fff;
+    padding: 2rem 2.5rem; margin-top: 2rem;
+    font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-style: italic; line-height: 1.6;
+    border-left: 3px solid var(--gold);
+  }
+  .intro-side { padding-top: 1rem; }
+  .year-chip {
+    display: inline-flex; align-items: center;
+    background: var(--forest); color: var(--gold);
+    font-family: 'Cormorant Garamond', serif; font-size: 0.95rem; font-weight: 500;
+    padding: 0.3rem 0.9rem; margin-bottom: 1.25rem;
+    letter-spacing: 0.05em;
+  }
+
+  /* TIMELINE */
+  #timeline { background: var(--forest); color: #fff; }
+  #timeline .section-label { color: var(--gold); }
+  #timeline .section-label::after { background: var(--gold); }
+  #timeline .section-title { color: #fff; }
+  #timeline .gold-rule { background: rgba(201,168,88,0.4); }
+  .timeline-items { position: relative; padding-left: 2rem; }
+  .timeline-items::before {
+    content: ''; position: absolute; left: 0; top: 0.4rem; bottom: 0.4rem;
+    width: 1px; background: linear-gradient(to bottom, var(--gold), rgba(201,168,88,0.1));
+  }
+  .timeline-item { position: relative; padding-left: 2.5rem; padding-bottom: 3.5rem; }
+  .timeline-item:last-child { padding-bottom: 0; }
+  .timeline-dot {
+    position: absolute; left: -2.1rem; top: 0.45rem;
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--gold); border: 2px solid var(--forest);
+    box-shadow: 0 0 0 4px rgba(201,168,88,0.2);
+  }
+  .timeline-year {
+    font-family: 'Cormorant Garamond', serif; font-size: 0.95rem; font-weight: 500;
+    color: var(--gold); letter-spacing: 0.1em; margin-bottom: 0.4rem;
+  }
+  .timeline-heading {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 400;
+    color: #fff; margin-bottom: 0.75rem;
+  }
+  .timeline-body { font-size: 0.92rem; color: rgba(255,255,255,0.6); line-height: 1.85; max-width: 520px; }
+
+  /* MISSION */
+  #mission { background: var(--cream-dark); }
+  .mission-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px; }
+  .mission-block {
+    padding: 3rem 2.5rem;
+    background: var(--cream);
+    border-top: 3px solid transparent;
+    transition: border-color 0.3s, transform 0.3s;
+  }
+  .mission-block:hover { border-color: var(--gold); transform: translateY(-4px); }
+  .mission-block.active-border { border-color: var(--forest); }
+  .mission-block-label {
+    font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--forest-light); font-weight: 500; margin-bottom: 1rem;
+  }
+  .mission-block-title {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 400;
+    color: var(--forest); margin-bottom: 1rem; line-height: 1.2;
+  }
+  .mission-block-body { font-size: 0.9rem; color: var(--muted); line-height: 1.85; }
+
+  /* PILLARS */
+  #pillars { background: var(--cream); }
+  .pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+  .pillar-card {
+    padding: 2.5rem; border: 1px solid var(--border);
+    position: relative; overflow: hidden;
+    transition: box-shadow 0.4s, transform 0.4s;
+  }
+  .pillar-card::before {
+    content: attr(data-num);
+    position: absolute; top: -0.5rem; right: 1rem;
+    font-family: 'Cormorant Garamond', serif; font-size: 7rem; font-weight: 500;
+    color: rgba(13, 43, 29, 0.05); line-height: 1;
+  }
+  .pillar-card:hover { box-shadow: 0 12px 40px rgba(13,43,29,0.1); transform: translateY(-6px); }
+  .pillar-icon {
+    width: 48px; height: 48px; background: var(--forest);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 1.5rem;
+  }
+  .pillar-icon svg { width: 22px; height: 22px; stroke: var(--gold); fill: none; stroke-width: 1.5; }
+  .pillar-num {
+    font-size: 0.68rem; letter-spacing: 0.2em; color: var(--gold); text-transform: uppercase;
+    font-weight: 500; margin-bottom: 0.5rem;
+  }
+  .pillar-title {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; font-weight: 400;
+    color: var(--forest); margin-bottom: 1.25rem; line-height: 1.25;
+  }
+  .pillar-list { list-style: none; }
+  .pillar-list li {
+    font-size: 0.88rem; color: var(--muted); padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.06); line-height: 1.6;
+    display: flex; gap: 0.6rem; align-items: flex-start;
+  }
+  .pillar-list li::before { content: '—'; color: var(--gold); flex-shrink: 0; font-weight: 300; }
+  .pillar-list li:last-child { border-bottom: none; }
+
+  /* INSTITUTION */
+  #institution { background: var(--forest); color: #fff; }
+  #institution .section-label { color: var(--gold); }
+  #institution .section-label::after { background: var(--gold); }
+  #institution .section-title { color: #fff; }
+  #institution .section-lead { color: rgba(255,255,255,0.55); }
+  .institution-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .institution-card {
+    padding: 2rem 1.75rem; border: 1px solid rgba(201,168,88,0.2);
+    background: rgba(255,255,255,0.04);
+    transition: background 0.3s, border-color 0.3s;
+  }
+  .institution-card:hover { background: rgba(255,255,255,0.08); border-color: rgba(201,168,88,0.45); }
+  .institution-role {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.15rem;
+    color: var(--gold-light); margin-bottom: 1rem; line-height: 1.4; font-weight: 400;
+  }
+  .institution-org { font-size: 0.88rem; color: rgba(255,255,255,0.85); font-weight: 500; margin-bottom: 0.4rem; }
+  .institution-org-short {
+    display: inline-block; font-size: 0.68rem; color: var(--gold); letter-spacing: 0.1em;
+    border: 1px solid rgba(201,168,88,0.3); padding: 0.15rem 0.5rem; margin-left: 0.5rem;
+  }
+  .institution-parent { font-size: 0.78rem; color: rgba(255,255,255,0.4); }
+
+  /* ECOSYSTEM */
+  #ecosystem { background: var(--cream-dark); }
+  .ecosystem-layers { display: flex; flex-direction: column; gap: 1.5rem; }
+  .eco-layer {
+    display: grid; grid-template-columns: 200px 1fr;
+    gap: 0; align-items: stretch;
+    border: 1px solid var(--border);
+    overflow: hidden;
+  }
+  .eco-layer-tag {
+    background: var(--forest); color: #fff;
+    padding: 2rem 1.5rem; display: flex; flex-direction: column; justify-content: center;
+  }
+  .eco-layer-num {
+    font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--gold);
+    line-height: 1; margin-bottom: 0.4rem;
+  }
+  .eco-layer-name { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.5); }
+  .eco-layer-content { padding: 2rem 2.5rem; background: var(--cream); }
+  .eco-layer-title {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.35rem;
+    color: var(--forest); margin-bottom: 0.6rem; font-weight: 400;
+  }
+  .eco-layer-body { font-size: 0.9rem; color: var(--muted); line-height: 1.8; }
+
+  /* ROADMAP */
+  #roadmap { background: var(--cream); }
+  .roadmap-years { display: flex; flex-direction: column; gap: 0; border: 1px solid var(--border); }
+  .roadmap-row {
+    display: grid; grid-template-columns: 100px 1fr;
+    border-bottom: 1px solid var(--border);
+    overflow: hidden; transition: background 0.3s;
+  }
+  .roadmap-row:last-child { border-bottom: none; }
+  .roadmap-row:hover { background: rgba(13,43,29,0.025); }
+  .roadmap-row.highlight { background: var(--forest); }
+  .roadmap-year {
+    padding: 1.75rem 1.5rem;
+    font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-weight: 500;
+    color: var(--forest); border-right: 1px solid var(--border);
+    display: flex; align-items: center;
+  }
+  .roadmap-row.highlight .roadmap-year { color: var(--gold); border-right-color: rgba(201,168,88,0.2); }
+  .roadmap-content { padding: 1.75rem 2rem; font-size: 0.9rem; color: var(--muted); line-height: 1.75; display: flex; align-items: center; }
+  .roadmap-row.highlight .roadmap-content { color: rgba(255,255,255,0.8); }
+  .roadmap-tag {
+    display: inline-block; font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase;
+    background: var(--gold); color: var(--forest); padding: 0.15rem 0.6rem;
+    font-weight: 600; margin-bottom: 0.5rem; vertical-align: middle; margin-left: 0.5rem;
+  }
+
+  /* DIFFERENTIATORS */
+  #diff { background: var(--forest); color: #fff; }
+  #diff .section-label { color: var(--gold); }
+  #diff .section-label::after { background: var(--gold); }
+  #diff .section-title { color: #fff; }
+  .diff-list { display: flex; flex-direction: column; gap: 0; }
+  .diff-item {
+    display: grid; grid-template-columns: 80px 1fr;
+    padding: 2rem 0; border-bottom: 1px solid rgba(255,255,255,0.07);
+    gap: 2rem; align-items: start; transition: background 0.3s;
+    padding-left: 0; padding-right: 0;
+  }
+  .diff-item:first-child { border-top: 1px solid rgba(255,255,255,0.07); }
+  .diff-num {
+    font-family: 'Cormorant Garamond', serif; font-size: 3rem; font-weight: 300;
+    color: rgba(201,168,88,0.25); line-height: 1; padding-top: 0.2rem;
+  }
+  .diff-body {}
+  .diff-title {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-weight: 400;
+    color: #fff; margin-bottom: 0.6rem;
+  }
+  .diff-text { font-size: 0.9rem; color: rgba(255,255,255,0.55); line-height: 1.8; }
+
+  /* PARTNERS */
+  #partners { background: var(--cream-dark); }
+  .partner-types { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: var(--border); }
+  .partner-type {
+    background: var(--cream); padding: 2rem 1.5rem; text-align: center;
+    transition: background 0.3s, transform 0.3s; cursor: default;
+  }
+  .partner-type:hover { background: var(--forest); transform: scale(1.02); z-index: 2; }
+  .partner-type:hover .partner-type-title { color: #fff; }
+  .partner-type:hover .partner-type-body { color: rgba(255,255,255,0.5); }
+  .partner-type:hover .partner-icon-wrap { background: rgba(201,168,88,0.15); }
+  .partner-icon-wrap {
+    width: 48px; height: 48px; border-radius: 50%;
+    background: rgba(13,43,29,0.08); margin: 0 auto 1rem;
+    display: flex; align-items: center; justify-content: center;
+    transition: background 0.3s;
+  }
+  .partner-icon-wrap svg { width: 20px; height: 20px; stroke: var(--forest-light); fill: none; stroke-width: 1.5; transition: stroke 0.3s; }
+  .partner-type:hover .partner-icon-wrap svg { stroke: var(--gold); }
+  .partner-type-num {
+    font-size: 0.65rem; letter-spacing: 0.15em; color: var(--gold); text-transform: uppercase;
+    font-weight: 500; margin-bottom: 0.5rem; transition: color 0.3s;
+  }
+  .partner-type:hover .partner-type-num { color: var(--gold-light); }
+  .partner-type-title {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.1rem;
+    color: var(--forest); margin-bottom: 0.5rem; line-height: 1.3; transition: color 0.3s;
+  }
+  .partner-type-body { font-size: 0.78rem; color: var(--muted); line-height: 1.6; transition: color 0.3s; }
+
+  /* CLOSING */
+  #closing {
+    background: var(--forest); color: #fff;
+    text-align: center; padding: 8rem 2rem;
+    position: relative; overflow: hidden;
+  }
+  #closing::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(ellipse 70% 60% at 50% 0%, rgba(45,107,66,0.5) 0%, transparent 60%);
+  }
+  .closing-content { position: relative; z-index: 2; max-width: 700px; margin: 0 auto; }
+  .closing-quote {
+    font-family: 'Cormorant Garamond', serif; font-size: clamp(1.5rem, 3.5vw, 2.4rem);
+    font-weight: 300; font-style: italic; color: rgba(255,255,255,0.9);
+    line-height: 1.5; margin-bottom: 1rem;
+  }
+  .closing-attr {
+    font-size: 0.78rem; letter-spacing: 0.2em; color: var(--gold); text-transform: uppercase;
+    margin-bottom: 4rem;
+  }
+  .closing-logo {
+    font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 500;
+    color: var(--gold-light); margin-bottom: 0.5rem; letter-spacing: 0.05em;
+  }
+  .closing-tagline { font-size: 0.82rem; color: rgba(255,255,255,0.4); letter-spacing: 0.1em; margin-bottom: 3rem; }
+  .contact-grid { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin-bottom: 4rem; }
+  .contact-item { text-align: center; }
+  .contact-label { font-size: 0.68rem; letter-spacing: 0.15em; color: var(--gold); text-transform: uppercase; margin-bottom: 0.25rem; }
+  .contact-value { font-size: 0.95rem; color: rgba(255,255,255,0.75); }
+  .contact-value a { color: var(--gold-light); text-decoration: none; }
+  .gold-sep { width: 60px; height: 1px; background: rgba(201,168,88,0.3); margin: 0 auto 3rem; }
+  .footer-note { font-size: 0.75rem; color: rgba(255,255,255,0.2); font-style: italic; max-width: 500px; margin: 0 auto; line-height: 1.7; }
+
+  /* KEYFRAMES */
+  @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeInUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 0.3; transform: scaleY(1); }
+    50% { opacity: 0.8; transform: scaleY(1.1); }
+  }
+
+  /* COUNTER */
+  .count-up { font-variant-numeric: tabular-nums; }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.5rem; }
+    nav.scrolled { padding: 0.75rem 1.5rem; }
+    .nav-links { display: none; }
+    .intro-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .mission-grid { grid-template-columns: 1fr; gap: 2px; }
+    .pillars-grid { grid-template-columns: 1fr; }
+    .institution-cards { grid-template-columns: 1fr; }
+    .partner-types { grid-template-columns: 1fr 1fr; }
+    .eco-layer { grid-template-columns: 1fr; }
+    .eco-layer-tag { flex-direction: row; gap: 1rem; align-items: center; padding: 1.25rem 1.5rem; }
+    .hero-stats { gap: 2rem; }
+    .diff-item { grid-template-columns: 50px 1fr; gap: 1rem; }
+    .roadmap-row { grid-template-columns: 80px 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a class="nav-logo" href="#hero">CON ĐƯỜNG HỮU CƠ <span>· CDHC</span></a>
+  <ul class="nav-links">
+    <li><a href="#timeline">Hành Trình</a></li>
+    <li><a href="#pillars">Năng Lực</a></li>
+    <li><a href="#institution">Vị Thế</a></li>
+    <li><a href="#roadmap">Lộ Trình</a></li>
+    <li><a href="#partners">Đồng Hành</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-texture"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Hồ Sơ Năng Lực & Tầm Nhìn Chiến Lược</div>
+    <p class="hero-eyebrow">Capability Statement & Strategic Vision 2026 – 2030</p>
+    <h1 class="hero-title">Con Đường<br><em>Hữu Cơ</em></h1>
+    <p class="hero-subtitle">Công nghệ · Nông nghiệp · Cộng đồng</p>
+
+    <blockquote class="hero-quote">
+      "Chúng tôi không bán một sản phẩm hữu cơ. Chúng tôi xây một nền kinh tế mà ở đó, sự tử tế là con đường ngắn nhất dẫn đến thành công."
+    </blockquote>
+
+    <div class="hero-divider"><span>cdhc.vn · est. 2020</span></div>
+
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="hero-stat-num count-up" data-target="20000">0</span>
+        <span class="hero-stat-label">Thành viên cộng đồng</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num count-up" data-target="6">0</span>
+        <span class="hero-stat-label">Năm kinh nghiệm</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num count-up" data-target="3">0</span>
+        <span class="hero-stat-label">Vị trí quốc gia</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num" style="font-size:2rem">2030</span>
+        <span class="hero-stat-label">Tầm nhìn niêm yết HOSE</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Khám phá</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section id="intro">
+  <div class="container">
+    <div class="intro-grid">
+      <div class="reveal">
+        <span class="section-label">Thông Điệp Mở Đầu</span>
+        <h2 class="section-title" style="margin-bottom:2rem">Đảo ngược<br><em>trật tự cũ</em></h2>
+        <span class="gold-rule"></span>
+        <div class="intro-body">
+          <p>Trong nửa thế kỷ qua, thế giới đã chạy theo một mô hình tăng trưởng đặt sản lượng lên trên sức khỏe, đặt lợi nhuận ngắn hạn lên trên hệ sinh thái. Hệ quả là khủng hoảng thực phẩm bẩn, đất đai cạn kiệt, niềm tin xã hội bị xói mòn.</p>
+          <p>Khởi nguồn từ năm 2020 với một niềm tin giản dị — <em>rằng nông nghiệp tử tế cần một con đường tử tế để đi ra thị trường</em> — sau sáu năm, chúng tôi đã trở thành một trong những hệ sinh thái hiếm hoi tại Việt Nam đồng thời sở hữu ba trụ cột cốt lõi.</p>
+          <div class="intro-highlight">
+            "Hồ sơ này gửi đến những đối tác đang tìm kiếm <em>the next defensible moat in emerging markets</em> — một lợi thế cạnh tranh thực sự không thể sao chép, vì nó được xây bằng niềm tin."
+          </div>
+        </div>
+      </div>
+      <div class="intro-side reveal delay-2">
+        <div class="year-chip">Bước ngoặt thể chế · 2026</div>
+        <p style="font-size:0.95rem;color:var(--muted);line-height:1.9;margin-bottom:1.5rem">Năm 2026 đánh dấu bước chuyển mình lớn nhất trong lịch sử doanh nghiệp: Con Đường Hữu Cơ chính thức trở thành thành viên lãnh đạo của ba hiệp hội cấp quốc gia, đặt nền móng thể chế cho một mô hình <strong>Công nghệ – Nông nghiệp – Cộng đồng</strong> chưa từng có tiền lệ trong khu vực ASEAN.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+          <div style="padding:1.5rem;border:1px solid var(--border);background:var(--cream-dark)">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--forest);font-weight:500;line-height:1">1M+</div>
+            <div style="font-size:0.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em">Mục tiêu thành viên 2030</div>
+          </div>
+          <div style="padding:1.5rem;border:1px solid var(--border);background:var(--cream-dark)">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--forest);font-weight:500;line-height:1">1.000</div>
+            <div style="font-size:0.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em">Trạm cộng đồng 2030</div>
+          </div>
+          <div style="padding:1.5rem;border:1px solid var(--border);background:var(--cream-dark)">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--forest);font-weight:500;line-height:1">ASEAN</div>
+            <div style="font-size:0.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em">Tầm nhìn khu vực</div>
+          </div>
+          <div style="padding:1.5rem;border:1px solid var(--border);background:var(--cream-dark)">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--forest);font-weight:500;line-height:1">HOSE</div>
+            <div style="font-size:0.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em">Niêm yết mục tiêu</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start">
+      <div class="reveal">
+        <span class="section-label">Hành Trình Hình Thành</span>
+        <h2 class="section-title" style="color:#fff;margin-bottom:1rem">Sáu năm<br><em>kiến tạo nền móng</em></h2>
+        <span class="gold-rule" style="background:rgba(201,168,88,0.4)"></span>
+        <p style="font-size:0.95rem;color:rgba(255,255,255,0.5);line-height:1.85;max-width:380px">Mỗi giai đoạn không phải là một bước leo thang thông thường — mà là một lớp nền tảng mới được bồi đắp có chủ đích.</p>
+      </div>
+      <div class="timeline-items">
+        <div class="timeline-item reveal delay-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2020 — Khởi Nguyên</div>
+          <h3 class="timeline-heading">Nghiên cứu & Sản xuất Hữu Cơ</h3>
+          <p class="timeline-body">Thành lập với sứ mệnh nghiên cứu vật tư nông nghiệp hữu cơ. Thương hiệu được đăng ký bảo hộ ngay từ những ngày đầu, khẳng định cam kết dài hạn với thị trường.</p>
+        </div>
+        <div class="timeline-item reveal delay-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2020 – 2023 — Xây Cộng Đồng</div>
+          <h3 class="timeline-heading">20.000 thành viên trung thành</h3>
+          <p class="timeline-body">Chọn con đường "xây cộng đồng trước, bán hàng sau" — một quyết định chiến lược dài hạn tạo ra tài sản không thể sao chép: niềm tin và chiều sâu kết nối.</p>
+        </div>
+        <div class="timeline-item reveal delay-3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2023 — Tách Lập Ban Công Nghệ</div>
+          <h3 class="timeline-heading">Phòng thí nghiệm trải nghiệm số</h3>
+          <p class="timeline-body">Nhận thức rõ rằng nông nghiệp tương lai không thể thiếu công nghệ. Tập trung vào game như một phòng lab để hiểu hành vi số người tiêu dùng.</p>
+        </div>
+        <div class="timeline-item reveal delay-4">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2024 — MSCILabs Quốc Tế</div>
+          <h3 class="timeline-heading">Xuất khẩu năng lực công nghệ</h3>
+          <p class="timeline-body">Lần đầu tiên một doanh nghiệp hữu cơ Việt Nam xuất khẩu <em>năng lực công nghệ</em>, không phải nông sản. Game, Blockchain, thị trường quốc tế.</p>
+        </div>
+        <div class="timeline-item reveal delay-5">
+          <div class="timeline-dot" style="background:var(--gold);box-shadow:0 0 0 6px rgba(201,168,88,0.3)"></div>
+          <div class="timeline-year">2026 — Bước Ngoặt Thể Chế</div>
+          <h3 class="timeline-heading">Ba vị trí lãnh đạo quốc gia</h3>
+          <p class="timeline-body">Được tín nhiệm vào ba vị trí lãnh đạo cấp quốc gia. Công bố định hướng chiến lược lấy công nghệ làm trung tâm, vận hành hệ thống Kinh Tế Cộng Đồng.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION -->
+<section id="mission">
+  <div class="container" style="margin-bottom:3rem">
+    <div class="reveal" style="text-align:center;max-width:600px;margin:0 auto 3rem">
+      <span class="section-label" style="justify-content:center">Sứ Mệnh · Tầm Nhìn · Triết Lý</span>
+      <h2 class="section-title">Ba điều<br><em>định hướng mọi quyết định</em></h2>
+    </div>
+  </div>
+  <div class="container">
+    <div class="mission-grid">
+      <div class="mission-block active-border reveal delay-1">
+        <div class="mission-block-label">01 · Sứ Mệnh</div>
+        <h3 class="mission-block-title">Kết nối tử tế với tử tế</h3>
+        <p class="mission-block-body">Kết nối các nhà sản xuất hữu cơ đạt chuẩn với cộng đồng người tiêu dùng có ý thức, thông qua một nền tảng công nghệ minh bạch và mô hình kinh tế chia sẻ giá trị công bằng.</p>
+      </div>
+      <div class="mission-block reveal delay-2">
+        <div class="mission-block-label">02 · Tầm Nhìn 2030</div>
+        <h3 class="mission-block-title">Hàng đầu Đông Nam Á</h3>
+        <p class="mission-block-body">Trở thành hệ sinh thái Công nghệ – Nông nghiệp – Cộng đồng hàng đầu ASEAN, doanh nghiệp đầu tiên niêm yết HOSE theo mô hình tích hợp ba trụ cột.</p>
+      </div>
+      <div class="mission-block reveal delay-3">
+        <div class="mission-block-label">03 · Triết Lý Vận Hành</div>
+        <h3 class="mission-block-title">Phép tính kinh tế của tử tế</h3>
+        <p class="mission-block-body">Khi AI loại bỏ khan hiếm, Blockchain đảm bảo minh bạch, và cộng đồng được giáo dục từ sớm — phục vụ cộng đồng trở thành con đường ngắn nhất để thành công.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<section id="pillars">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:3.5rem">
+      <span class="section-label">Ba Trụ Cột Năng Lực Cốt Lõi</span>
+      <h2 class="section-title">Những gì chúng tôi<br><em>đã xây trong sáu năm</em></h2>
+    </div>
+    <div class="pillars-grid">
+      <!-- Pillar 1 -->
+      <div class="pillar-card reveal delay-1" data-num="1">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12l2 2 4-4"/><path d="M12 6v2M12 16v2M6 12h2M16 12h2"/></svg>
+        </div>
+        <div class="pillar-num">Trụ Cột 01</div>
+        <h3 class="pillar-title">Khoa Học Nông Nghiệp Hữu Cơ</h3>
+        <ul class="pillar-list">
+          <li>Nghiên cứu & sản xuất vật tư, phân bón, thuốc BVTV hữu cơ dưới thương hiệu bảo hộ</li>
+          <li>Quy trình canh tác hữu cơ tuần hoàn bền vững cho doanh nghiệp & HTX</li>
+          <li>Chia sẻ tài sản trí tuệ: công trình nghiên cứu mở cho đối tác trong hệ sinh thái</li>
+        </ul>
+      </div>
+      <!-- Pillar 2 -->
+      <div class="pillar-card reveal delay-2" data-num="2">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1"/></svg>
+        </div>
+        <div class="pillar-num">Trụ Cột 02</div>
+        <h3 class="pillar-title">Công Nghệ Cấp Quốc Tế <span style="font-size:0.8rem;color:var(--gold)">MSCILabs</span></h3>
+        <ul class="pillar-list">
+          <li>Game & Gamification — nền tảng giữ chân và giáo dục cộng đồng người tiêu dùng</li>
+          <li>Blockchain — truy xuất nguồn gốc, hợp đồng thông minh, ví số, chống hàng giả</li>
+          <li>Trí Tuệ Nhân Tạo — tự động hóa nội bộ và tư vấn triển khai cho khách hàng quốc tế</li>
+        </ul>
+      </div>
+      <!-- Pillar 3 -->
+      <div class="pillar-card reveal delay-3" data-num="3">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><path d="M21 21v-2a4 4 0 0 0-3-3.85"/></svg>
+        </div>
+        <div class="pillar-num">Trụ Cột 03</div>
+        <h3 class="pillar-title">Cộng Đồng & Kinh Tế Cộng Đồng</h3>
+        <ul class="pillar-list">
+          <li>20.000 thành viên hiện hữu → mục tiêu 1.000.000 thành viên vào năm 2030</li>
+          <li>100 Trạm Cộng Đồng toàn quốc → 1.000 trạm năm 2030, mở rộng ASEAN</li>
+          <li>Chia sẻ doanh thu 3 bên, escrow bảo vệ giao dịch, cashback & hoa hồng tự động</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTITUTION -->
+<section id="institution">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:3.5rem">
+      <span class="section-label">Vị Thế Thể Chế Quốc Gia · 2026</span>
+      <h2 class="section-title" style="color:#fff">Ba vị trí lãnh đạo<br><em>cấp quốc gia</em></h2>
+      <p class="section-lead">Không chỉ là chức danh — đây là nền móng thể chế cho phép Con Đường Hữu Cơ tham gia định hình chính sách và kết nối hàng nghìn doanh nghiệp thành viên.</p>
+    </div>
+    <div class="institution-cards">
+      <div class="institution-card reveal delay-1">
+        <div class="institution-role">Phó Chủ tịch Thường trực kiêm Trưởng Ban Công nghệ</div>
+        <div class="institution-org">Hiệp hội Phát triển Doanh nghiệp Tư nhân & Kinh tế Tập thể Việt Nam <span class="institution-org-short">VAPEC</span></div>
+        <div class="institution-parent">Cơ quan chủ quản: Bộ Tài chính</div>
+      </div>
+      <div class="institution-card reveal delay-2">
+        <div class="institution-role">Trưởng Ban Công nghệ</div>
+        <div class="institution-org">Trung tâm Công nghệ Chống hàng giả <span class="institution-org-short">QSAC</span></div>
+        <div class="institution-parent">Thuộc Hiệp hội Chống hàng giả & Bảo vệ Người tiêu dùng (VATAP)</div>
+      </div>
+      <div class="institution-card reveal delay-3">
+        <div class="institution-role">Trưởng Ban Công nghệ</div>
+        <div class="institution-org">Hiệp hội Công nghiệp Văn hóa <span class="institution-org-short">VCIDA</span></div>
+        <div class="institution-parent">Định hướng chính sách công nghiệp văn hóa quốc gia</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ECOSYSTEM -->
+<section id="ecosystem">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;margin-bottom:4rem">
+      <div class="reveal">
+        <span class="section-label">Hệ Sinh Thái Vận Hành</span>
+        <h2 class="section-title">Ba lớp<br><em>khép kín nhưng mở rộng</em></h2>
+      </div>
+      <div class="reveal delay-2" style="padding-top:3rem">
+        <p style="font-size:0.95rem;color:var(--muted);line-height:1.85">Cơ chế Trạm Cộng Đồng là điểm giao của ba lớp — vừa là điểm bán, vừa là điểm trải nghiệm, vừa là điểm tổ chức cộng đồng địa phương. Đây là <em>moat</em> thực sự — vì để sao chép, đối thủ không chỉ cần vốn và công nghệ, mà cần <strong>thời gian</strong> và <strong>niềm tin</strong>.</p>
+      </div>
+    </div>
+    <div class="ecosystem-layers">
+      <div class="eco-layer reveal delay-1">
+        <div class="eco-layer-tag">
+          <div class="eco-layer-num">01</div>
+          <div class="eco-layer-name">Supply Side</div>
+        </div>
+        <div class="eco-layer-content">
+          <h3 class="eco-layer-title">Nguồn Cung — Nhà sản xuất hữu cơ đạt chuẩn</h3>
+          <p class="eco-layer-body">Doanh nghiệp sản xuất, hợp tác xã, hộ nông dân đạt chuẩn được kết nối, được chia sẻ tài nguyên khoa học, được hưởng quy trình kiểm định và bảo chứng pháp lý đầy đủ.</p>
+        </div>
+      </div>
+      <div class="eco-layer reveal delay-2">
+        <div class="eco-layer-tag">
+          <div class="eco-layer-num">02</div>
+          <div class="eco-layer-name">Infrastructure</div>
+        </div>
+        <div class="eco-layer-content">
+          <h3 class="eco-layer-title">Hạ Tầng — Nền tảng công nghệ tự phát triển</h3>
+          <p class="eco-layer-body">Hệ thống định danh người dùng, ví số đa lớp, giới thiệu hai chiều, chống gian lận (5 quy tắc anomaly detection real-time), thanh toán phân tách 3 bên, escrow bảo vệ T+14.</p>
+        </div>
+      </div>
+      <div class="eco-layer reveal delay-3">
+        <div class="eco-layer-tag">
+          <div class="eco-layer-num">03</div>
+          <div class="eco-layer-name">Demand Side</div>
+        </div>
+        <div class="eco-layer-content">
+          <h3 class="eco-layer-title">Cộng Đồng — Người tiêu dùng có ý thức & cấu trúc</h3>
+          <p class="eco-layer-body">Không phải khách hàng đơn lẻ — họ là stakeholder có ví, có lịch sử giao dịch, được giáo dục, được thưởng khi giới thiệu, được hoàn tiền minh bạch và trao quyền giám sát chất lượng.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:3.5rem">
+      <span class="section-label">Lộ Trình Phát Triển</span>
+      <h2 class="section-title">2026 – <em>2030</em></h2>
+      <span class="gold-rule"></span>
+    </div>
+    <div class="roadmap-years reveal">
+      <div class="roadmap-row">
+        <div class="roadmap-year">2026</div>
+        <div class="roadmap-content">Hoàn thiện hệ thống Kinh Tế Cộng Đồng. Triển khai 100 Trạm Cộng Đồng toàn quốc. Phủ thương hiệu khắp các tỉnh thành.</div>
+      </div>
+      <div class="roadmap-row">
+        <div class="roadmap-year">2027</div>
+        <div class="roadmap-content">Mở rộng mạng lưới đối tác sản xuất. Triển khai chương trình chia sẻ công nghệ – khoa học cho toàn hệ sinh thái.</div>
+      </div>
+      <div class="roadmap-row">
+        <div class="roadmap-year">2028</div>
+        <div class="roadmap-content">Đạt <strong>500.000 thành viên</strong> cộng đồng. Khởi động bước thử nghiệm thị trường ASEAN đầu tiên.</div>
+      </div>
+      <div class="roadmap-row">
+        <div class="roadmap-year">2029</div>
+        <div class="roadmap-content">Chính thức hiện diện tại ít nhất <strong>3 quốc gia ASEAN</strong>. 700+ Trạm Cộng Đồng. Hàng trăm doanh nghiệp hữu cơ trong hệ sinh thái.</div>
+      </div>
+      <div class="roadmap-row highlight">
+        <div class="roadmap-year">2030</div>
+        <div class="roadmap-content">
+          <div>
+            <div style="margin-bottom:0.5rem"><strong style="color:var(--gold-light)">Mục tiêu đỉnh cao:</strong> <span class="roadmap-tag">Niêm yết HOSE</span></div>
+            Hơn 1.000.000 thành viên · 1.000 Trạm Cộng Đồng · Doanh nghiệp Việt Nam đầu tiên niêm yết theo mô hình tích hợp Công nghệ – Nông nghiệp – Cộng đồng.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFFERENTIATORS -->
+<section id="diff">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:3.5rem">
+      <span class="section-label">Điều Gì Khiến Chúng Tôi Khác Biệt</span>
+      <h2 class="section-title" style="color:#fff">Năm lợi thế<br><em>không thể sao chép</em></h2>
+    </div>
+    <div class="diff-list">
+      <div class="diff-item reveal delay-1">
+        <div class="diff-num">01</div>
+        <div class="diff-body">
+          <h3 class="diff-title">Tích hợp ba trụ cột — một cách thật sự</h3>
+          <p class="diff-text">Không phải công ty nông nghiệp "đang nghĩ đến chuyển đổi số". Không phải startup công nghệ "đang nghĩ đến thị trường nông sản". Chúng tôi đã vận hành cả ba — đồng thời — trong sáu năm.</p>
+        </div>
+      </div>
+      <div class="diff-item reveal delay-2">
+        <div class="diff-num">02</div>
+        <div class="diff-body">
+          <h3 class="diff-title">Hậu thuẫn thể chế cấp quốc gia</h3>
+          <p class="diff-text">Vai trò lãnh đạo trong ba hiệp hội trực thuộc Bộ Tài chính mở ra quyền tiếp cận chính sách, kênh phân phối tổ chức, và mạng lưới doanh nghiệp mà các đối thủ cùng quy mô không có.</p>
+        </div>
+      </div>
+      <div class="diff-item reveal delay-3">
+        <div class="diff-num">03</div>
+        <div class="diff-body">
+          <h3 class="diff-title">Năng lực công nghệ đã được kiểm chứng quốc tế</h3>
+          <p class="diff-text">MSCILabs không phải bộ phận IT — đó là thương hiệu công nghệ độc lập đã có khách hàng quốc tế, đã làm Blockchain, đã triển khai AI ở quy mô sản phẩm.</p>
+        </div>
+      </div>
+      <div class="diff-item reveal delay-4">
+        <div class="diff-num">04</div>
+        <div class="diff-body">
+          <h3 class="diff-title">Cộng đồng có cấu trúc, không phải tệp khách hàng</h3>
+          <p class="diff-text">20.000 thành viên không phải là "lead". Họ là stakeholder — có ví, có lịch sử giao dịch, có hệ thống thưởng, có người giới thiệu, có cơ chế giám sát chất lượng.</p>
+        </div>
+      </div>
+      <div class="diff-item reveal delay-5">
+        <div class="diff-num">05</div>
+        <div class="diff-body">
+          <h3 class="diff-title">Triết lý kinh tế độc lập có lý thuyết nền</h3>
+          <p class="diff-text">Sách <em>Kinh Tế Cộng Đồng</em> — công trình lý luận do người sáng lập biên soạn — là kim chỉ nam cho toàn bộ kiến trúc vận hành. Đây không phải mô hình "thử và sai".</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section id="partners">
+  <div class="container">
+    <div class="reveal" style="text-align:center;max-width:600px;margin:0 auto 3.5rem">
+      <span class="section-label" style="justify-content:center">Cơ Hội Đồng Hành Chiến Lược</span>
+      <h2 class="section-title">Năm loại hình<br><em>đối tác chiến lược</em></h2>
+    </div>
+  </div>
+  <div class="partner-types reveal">
+    <div class="partner-type">
+      <div class="partner-icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <div class="partner-type-num">01</div>
+      <h3 class="partner-type-title">Sản xuất Hữu Cơ</h3>
+      <p class="partner-type-body">Doanh nghiệp, HTX có sản phẩm đạt chuẩn, muốn tiếp cận thị trường cộng đồng</p>
+    </div>
+    <div class="partner-type">
+      <div class="partner-icon-wrap">
+        <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <div class="partner-type-num">02</div>
+      <h3 class="partner-type-title">Công Nghệ</h3>
+      <p class="partner-type-body">Tổ chức cần triển khai Blockchain, AI, nền tảng cộng đồng số với MSCILabs</p>
+    </div>
+    <div class="partner-type">
+      <div class="partner-icon-wrap">
+        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      </div>
+      <div class="partner-type-num">03</div>
+      <h3 class="partner-type-title">Hạ Tầng & Nhượng Quyền</h3>
+      <p class="partner-type-body">Đơn vị có mặt bằng, cộng đồng địa phương, vận hành Trạm Cộng Đồng</p>
+    </div>
+    <div class="partner-type">
+      <div class="partner-icon-wrap">
+        <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      </div>
+      <div class="partner-type-num">04</div>
+      <h3 class="partner-type-title">Tài Chính & Đầu Tư</h3>
+      <p class="partner-type-body">Quỹ đầu tư nhìn thấy cơ hội trong mô hình tích hợp hướng đến niêm yết HOSE 2030</p>
+    </div>
+    <div class="partner-type">
+      <div class="partner-icon-wrap">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </div>
+      <div class="partner-type-num">05</div>
+      <h3 class="partner-type-title">Quốc Tế ASEAN</h3>
+      <p class="partner-type-body">Tổ chức tại Đông Nam Á muốn nhập khẩu mô hình kinh tế cộng đồng hữu cơ</p>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section id="closing">
+  <div class="closing-content">
+    <div class="reveal">
+      <blockquote class="closing-quote">
+        "Một con đường đi xa nhất là con đường có nhiều người cùng đi."
+      </blockquote>
+      <p class="closing-attr">Con Đường Hữu Cơ</p>
+    </div>
+    <div class="gold-sep reveal delay-1"></div>
+    <div class="reveal delay-2">
+      <div class="closing-logo">CON ĐƯỜNG HỮU CƠ</div>
+      <p class="closing-tagline">Công nghệ · Nông nghiệp · Cộng đồng · Thành lập 2020</p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-label">Website</div>
+          <div class="contact-value"><a href="https://cdhc.vn" target="_blank">cdhc.vn</a></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Đối tác công nghệ</div>
+          <div class="contact-value">MSCILabs</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Thành lập</div>
+          <div class="contact-value">2020 · Thương hiệu bảo hộ</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Tầm nhìn</div>
+          <div class="contact-value">ASEAN & HOSE 2030</div>
+        </div>
+      </div>
+    </div>
+    <div class="gold-sep reveal delay-3"></div>
+    <p class="footer-note reveal delay-3">Tài liệu này là bản giới thiệu chiến lược. Mọi thông tin chi tiết về cơ cấu hợp tác, mô hình tài chính, và điều khoản đối tác sẽ được trao đổi trực tiếp với từng đơn vị quan tâm.</p>
+  </div>
+</section>
+
+<script>
+// SCROLL REVEAL
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => {
+  observer.observe(el);
+});
+
+// NAV SCROLL
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 80);
+});
+
+// COUNTER ANIMATION
+function animateCounter(el) {
+  const target = parseInt(el.dataset.target);
+  const duration = 2000;
+  const step = target / (duration / 16);
+  let current = 0;
+  const timer = setInterval(() => {
+    current += step;
+    if (current >= target) {
+      current = target;
+      clearInterval(timer);
+    }
+    if (target >= 1000) {
+      el.textContent = Math.floor(current).toLocaleString('vi-VN');
+    } else {
+      el.textContent = Math.floor(current);
+    }
+  }, 16);
+}
+
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting && e.target.dataset.target) {
+      animateCounter(e.target);
+      counterObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.5 });
+
+document.querySelectorAll('.count-up[data-target]').forEach(el => {
+  counterObserver.observe(el);
+});
+</script>
+</body>
+</html>
